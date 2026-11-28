@@ -1,6 +1,6 @@
 # Hey, I'm Nitesh Uday Naik 👋
 
-### Aspiring Java Full Stack Developer | ECE Student
+### Aspiring Java Full Stack Developer 
 
 Building practical applications, learning backend development, and turning ideas into working software.
 
